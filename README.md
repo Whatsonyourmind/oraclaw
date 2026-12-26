@@ -6,6 +6,8 @@
 [![Latency](https://img.shields.io/badge/latency-%3C25ms-blue)](mission-control/scripts/benchmark-all.ts)
 [![npm](https://img.shields.io/badge/npm-%40oraclaw-blue)](https://www.npmjs.com/org/oraclaw)
 [![API Status](https://img.shields.io/badge/API-live-brightgreen)](https://oraclaw-api.onrender.com/api/v1/health)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-whatsonyourmind-oraclaw-259a9168/badge.svg)](https://www.tensorblock.co/mcp/servers/github-whatsonyourmind-oraclaw-259a9168)
+
 
 **MCP Optimization Tools for AI Agents** -- 17 tools (11 free, no key), sub-25ms. Zero LLM cost.
 

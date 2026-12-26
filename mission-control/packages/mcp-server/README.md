@@ -1,5 +1,7 @@
 # OraClaw MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-whatsonyourmind-oraclaw-259a9168/badge.svg)](https://www.tensorblock.co/mcp/servers/github-whatsonyourmind-oraclaw-259a9168)
+
 **17 decision-intelligence tools your AI agent can call. Sub-25ms. 11 free without a key.**
 
 ```json
